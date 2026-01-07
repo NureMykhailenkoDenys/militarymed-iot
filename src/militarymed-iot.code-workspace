@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "G:/militarymed-iot"
+		},
+		{
+			"path": "G:/militarymed-backend"
+		},
+		{
+			"name": "military-iot",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
